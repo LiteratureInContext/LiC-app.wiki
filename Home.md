@@ -1,1 +1,1 @@
-Welcome to the LiC-app wiki!
+More technical documentation, outside of XML encoding.
